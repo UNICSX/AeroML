@@ -79,4 +79,4 @@ The reverse search currently works best when your target performance is reasonab
 
 ---
 
-Built by [Sanidhya](https://github.com/Sanidhyavijay24) — feel free to open an issue if something breaks.
+Built by [Sanidhya](https://github.com/Sanidhyavijay24) & [UNICSX](https://github.com/UNICSX) — feel free to open an issue if something breaks.
